@@ -1,0 +1,73 @@
+.carrusel {
+  display: flex;
+  justify-content: center;
+}
+.tamaño {
+  width: 80%;
+}
+
+.margin80 {
+  margin-top: 80;
+}
+
+.margin40 {
+  margin-top: 40;
+}
+
+.center{
+  text-align: center;
+}
+
+.centerimg{
+  border-radius: 10px;
+    border: 2px solid;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+    display: block;
+    margin: 40px auto;
+}
+
+#img:hover {
+  transform: scale(1.10);
+}
+
+.fila {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+#grande {
+  width: 37vw;
+}
+#goat1{
+    width: 52vw;
+}
+
+#goat2{
+    width: 50vw;
+}
+
+.globo {
+  background: #a6a5db;
+  border-radius: 28px;
+  padding: 15;
+  font-size: 20px;
+  margin: auto;
+}
+
+
+
+
+
+.altura {
+    margin-top: 20;
+  height: 400px;
+  width: auto;  
+}
+
+
+
+
+
+

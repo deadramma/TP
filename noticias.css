@@ -1,0 +1,33 @@
+
+main div div p{
+    font-size: 20px;
+}
+
+  .fila {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  .cuadro{
+    border-radius: 10px;
+    border: 4px solid #333;
+    background-color: #9c9bcf;
+    box-shadow: -11px 11px 15px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    margin: 15px;
+    
+  }
+  .grande {
+    flex: 2;
+  }
+  .mediano {
+    flex: 1;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+
+  
