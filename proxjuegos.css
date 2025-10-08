@@ -1,0 +1,22 @@
+.container {
+  max-width: 90vw; 
+  max-height: 120vw;
+  object-fit: cover;
+  margin: 10 auto; }
+
+.img1{
+    border-radius: 10px;
+}
+
+.carouselimg {
+  height: auto;
+  object-fit: contain;
+}
+
+.carousel-caption p {
+  background-color: rgba(0, 0, 0, 0.6); /* negro con transparencia */
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: inline-block;
+}
+

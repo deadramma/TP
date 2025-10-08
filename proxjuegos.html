@@ -10,80 +10,120 @@
 
     <link rel="stylesheet" href="style.css" />
   </head>
-<body>
-  <header>
-    <nav>
-      <a href="./index.html"
-        ><img src="./assets/icono.png" alt="icono"
-      /></a>
-      <ul class="oswald-uniquifier">
-        <li><a href="./index.html">Inicio </a></li>
-        <li><a href="./noticias.html">Noticias </a></li>
-        <li><a href="./juegosmensuales.html">Juegos Mensuales</a></li>
-        <li><a href="./proxjuegos.html">Proximos Juegos </a></li>
-        <li><a href="./contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
-  </header>
+  <body>
+    <header>
+      <nav>
+        <a href="./index.html"><img src="./assets/icono.png" alt="icono" /></a>
+        <ul class="oswald-uniquifier">
+          <li><a href="./index.html">Inicio </a></li>
+          <li><a href="./noticias.html">Noticias </a></li>
+          <li><a href="./juegosmensuales.html">Juegos Mensuales</a></li>
+          <li><a href="./proxjuegos.html">Proximos Juegos </a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+<h2 class="center">Proximos estrenos de juegos</h2>
 
 
- <div id="carouselExampleCaptions" class="carousel slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="./assets/juegos.webp" class="d-block w-100" alt="juegos">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>First slide label</h5>
-        <p>Some representative placeholder content for the first slide.</p>
+
+
+
+
+
+
+
+
+
+
+    <div id="carouselExampleCaptions" class="shadow-carousel carouselimg carousel slide container">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
       </div>
-    </div>
-    <div class="carousel-item">
-      <img src="./assets/noticia.webp" class="d-block w-100" alt="noticia">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
+      
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./assets/prox.webp" class=" img1 d-block w-100" alt="gta6" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>GTA VI</h5>
+            <p>
+              Jason y Lucia siempre han sabido que las cartas estaban en su
+              contra, pero cuando un golpe que parecía fácil sale mal, se ven
+              atrapados en el lado más oscuro del lugar más soleado de América,
+              en medio de una conspiración criminal que se extiende por todo el
+              estado de Leonida, y obligados a depender más que nunca el uno del
+              otro si quieren salir con vida.
+            </p>
+          </div>
+        </div>
+        <div class=" img1 carousel-item">
+          <img src="./assets/re9.webp" class="img1 d-block w-100" alt="re9" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Resident Evil Requiem</h5>
+            <p>
+              Resident Evil Requiem es la novena entrega de la línea principal
+              de Resident Evil. Prepárate para escapar de la muerte en una
+              experiencia que te estremecerá hasta los huesos. En 2026 comienza
+              una nueva era del survival horror. La última tecnología y la
+              amplia experiencia del equipo de desarrollo se aúnan en una
+              historia con personajes complejos y una jugabilidad más inmersiva
+              que nunca.
+            </p>
+          </div>
+        </div>
+        <div class=" carousel-item">
+          <img src="./assets/witcher.png" class=" img1 d-block w-100" alt="witcher" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>The Witcher 4</h5>
+            <p>
+              En este 2026 Al comienzo de una nueva saga, los jugadores asumen el papel de
+              Ciri y se embarcan en un viaje a través de un brutal mundo de
+              fantasía oscura.
+            </p>
+          </div>
+        </div>
       </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
-    <div class="carousel-item">
-      <img src="./assets/prox.webp" class="d-block w-100" alt="prox">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Third slide label</h5>
-        <p>Some representative placeholder content for the third slide.</p>
-      </div>
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   <!-- /* ESTE ES EL ICONO FIXED QUE TE MANDA A LA STORE */ -->
+    <!-- /* ESTE ES EL ICONO FIXED QUE TE MANDA A LA STORE */ -->
 
     <div class="fixed">
       <a href="https://store.playstation.com/es-ar/pages/latest" target="_blank"
@@ -92,17 +132,17 @@
     </div>
     <!-- /* ESTE ES EL ICONO FIXED QUE TE MANDA A LA STORE */ -->
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-<footer class="footer">
-  <nav class="footer-nav">
-    <a href="index.html">Inicio</a>
-    <a href="contacto.html">Contacto</a>
-  </nav>
-  <p class="footer-text">
-    Todos los derechos reservados a PlayStation &copy; 2025
-  </p>
-</footer>     
-</body>
-
-     
-     </html>
+    <footer class="footer">
+      <section>
+        <nav class="footer-nav">
+          <a href="index.html">Inicio</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <p class="footer-text">
+          Todos los derechos reservados a PlayStation &copy; 2025
+        </p>
+      </section>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

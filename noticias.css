@@ -23,10 +23,11 @@ main div div p{
   .mediano {
     flex: 1;
   }
-  img {
+  .notimg {
     max-width: 100%;
     height: auto;
     display: block;
+    border-radius: 20px;
   }
 
 

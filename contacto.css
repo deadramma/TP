@@ -1,0 +1,54 @@
+.contacto {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contacto h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-contacto label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-contacto input,
+.form-contacto select,
+.form-contacto textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.opciones-contacto {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.terminos {
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
